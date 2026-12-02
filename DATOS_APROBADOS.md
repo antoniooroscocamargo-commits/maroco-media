@@ -28,11 +28,12 @@
 
 ### 3. Fresadoras dentales marca MAROCO
 - Modelos: X3 PRO, X5 PRO, X51 PRO, X8 PRO (sin specs técnicas aprobadas todavía: describir solo como fresadoras dentales CAD/CAM).
+- También fresadora dental Whiteth X5 (el usuario autorizó mencionar la marca Whiteth; sin specs aprobadas).
 - Fotos: fresadoras_maroco_linea, fresadora_x51pro, fresadora_x5_blanca.
 
 ### 4. Escáneres
-- Escáner de modelos de laboratorio: versión MAX 5.0 MP y versión PRO S 3.7 MP. También escáner intraoral.
-- Mientras el usuario no confirme, NO usar el nombre de marca del escáner; decir "escáner de laboratorio".
+- Escáneres de laboratorio QScan: QSCAN MAX (5.0 MP) y QSCAN PRO S (3.7 MP). También escáner intraoral.
+- El usuario autorizó mencionar la marca QScan.
 - Foto: escaneres_lab_max_pros_intraoral.
 
 ### 5. Otros (solo mención general, sin specs)
