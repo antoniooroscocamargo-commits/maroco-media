@@ -2,4 +2,4 @@
 
 | Fecha | Tema (día del plan) | Archivo | Publicado en |
 |---|---|---|---|
-| 2026-12-02 | Día 1 – Polvo CoCrMoW | videos/2026-12-02-cocrmow.mp4 | FB Maroco (329911746883184_122228525888464036), FB Fusión Laser 3D (100977406396309_1014773041677830), IG (17985770790134210) |
+| 2026-12-02 | Día 1 – Polvo Cro-Co | videos/2026-12-02-cocrmow.mp4 | FB Maroco (329911746883184_122228525888464036), FB Fusión Laser 3D (100977406396309_1014773041677830), IG (17985770790134210) |
