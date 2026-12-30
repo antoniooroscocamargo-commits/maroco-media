@@ -1,5 +1,5 @@
 # Kit de videos 3D
-1. `bash tools/3d/preparar.sh torno /home/claude/trabajo` (o `laser`, `zirconia`): copia ese ejemplo e instala todo. Tarda 1-2 min.
+1. `bash tools/3d/preparar.sh torno /home/claude/trabajo` (o `polvo`, `laser`, `zirconia`): copia ese ejemplo e instala todo. Tarda 1-2 min.
 2. En la carpeta de trabajo, en este orden:
    - `voz.py`: cambia las frases de `L` (texto en pantalla, texto hablado o None). La última es la del cierre. `python3 voz.py` genera voz.wav y t.json (tiempos) y elige la toma mejor entendida.
    - `main.js`: escenas three.js. `window.draw(t)` elige la escena según `a(i)` = inicio de la frase i. El índice del cierre (END) es el de la última frase.
